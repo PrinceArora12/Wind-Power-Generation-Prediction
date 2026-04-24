@@ -1,5 +1,3 @@
-:
-
 🌬️ Wind Power Generation Prediction
 📌 Overview
 
